@@ -60,7 +60,7 @@ repos:
         args: ["--strict", "-c", ".github/yamllint-config.yaml"]
 
   - repo: https://github.com/hadolint/hadolint
-    rev: v2.15.1
+    rev: v2.17.0
     hooks:
       # Lint Dockerfiles
       - id: hadolint
